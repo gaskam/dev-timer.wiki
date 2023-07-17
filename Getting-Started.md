@@ -1,20 +1,12 @@
 Dev Timer is a very simple library to help you implement timings in your code. It's designed to stay precise over time.
 
-## Installation
+## Features
 
-You can easely install it using the command below :
-
-### npm
-
-```
-npm i dev-timer
-```
-
-### UNPKG
-
-```js
-import { Timer } from "https://unpkg.com/dev-timer@0.1.9/dist/Timer.js"
-```
+* 🤩 Extremely easy to use, even for beginners
+* 🪶 The zipped package is really lightweight
+* ⚙️ Unless native Javascript methods, it doesn't drift over time
+* 🥳 100% JS / TS 
+* 🤓 Minified ( soon )
 
 ## Usage
 
