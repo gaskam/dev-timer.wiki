@@ -1,5 +1,3 @@
-# Getting Started
-
 Dev Timer is a very simple library to help you implement timings in your code. It's designed to stay precise over time.
 
 ## Installation
