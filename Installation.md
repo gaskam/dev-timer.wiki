@@ -1,5 +1,5 @@
 There are two ways to install the package.
-You can easely install it using the command below :
+You can easily install it using the command below :
 
 > ⚠️ This library is not yet compatible with imports with script tag.
 

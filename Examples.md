@@ -2,10 +2,10 @@ All examples are written for NodeJS. You can use them in a browser by following 
 
 ## Basic
 
-This is a basic example of the dev-timer library that prints a message when the timer ends(after 15 seconds).
+This is a basic example of the dev-timer library that prints a message when the timer ends (after 15 seconds).
 
 ```js
-// Remove this line and refer to installation wiki page to use it in browser
+// Remove this line and refer to installation wiki page to use it in a browser
 const { Timer } = require('dev-timer');
 
 // Create a new timer instance with a 15 seconds duration
@@ -21,7 +21,7 @@ timer.onEnd = ()=>{
 
 ## Clock
 
-Simple example of the use of the dev-timer library that prints the time left to the timer every second.
+A simple example of the use of the dev-timer library that prints the time left to the timer every second.
 
 ```js
 const { Timer } = require('dev-timer');

@@ -4,7 +4,7 @@ Dev Timer is a very simple library to help you implement timings in your code. I
 
 * 🤩 Extremely easy to use, even for beginners
 * 🪶 The zipped package is really lightweight
-* ⚙️ Unless native Javascript methods, it doesn't drift over time
+* ⚙️ Unless native JavaScript methods, it doesn't drift over time
 * 🥳 100% JS / TS 
 * 🤓 Minified ( soon )
 
