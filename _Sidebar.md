@@ -13,6 +13,7 @@
 ## [Examples](https://github.com/BOT-maKeR-0000/dev-timer/wiki/Examples)
 - ### [Basic](https://github.com/BOT-maKeR-0000/dev-timer/wiki/Examples#basic)
 - ### [Clock](https://github.com/BOT-maKeR-0000/dev-timer/wiki/Examples#clock)
+- ### [Web Integration](https://github.com/BOT-maKeR-0000/dev-timer/wiki/Examples#web-integration)
 
 ## [Reference](https://github.com/BOT-maKeR-0000/dev-timer/wiki/Reference)
 - ### [Table of Centents](https://github.com/BOT-maKeR-0000/dev-timer/wiki/Reference#table-of-contents)
